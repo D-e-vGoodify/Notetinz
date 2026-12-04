@@ -34,19 +34,6 @@ app.use(
         credentials: true
     })
 )
-app.options(
-  "*",
-  cors({
-    origin: function (origin, callback) {
-      if (!origin || allowedOrigins.includes(origin)) {
-        callback(null, true);
-      } else {
-        callback(new Error("Not allowd by CORS"));
-      }
-    },
-    credentials: true,
-  }),
-);
 
 const mongoose = require('mongoose');
 const User = require('./model/user');
