@@ -19,7 +19,7 @@ const settings = require('./settingsRoute/settings');
 const allowedOrigins = [
     "https://notetinz.web.app",
     "https://notetinz.onrender.com",
-    "http://localhost:3000/"
+    "http://localhost:3000"
 ]
 
 app.use(
